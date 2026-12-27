@@ -1,7 +1,7 @@
 <h1 align="center">Hey there!👋 </h1>
 <h2 align="left">About me:</h2>
 <p>Im <b>Ibrahim</b> a student at Mohammed Premier University (UMP), from Morocco </p>
-<p align="left">📚 I'm currently learning <br>🎯 Goals:  </p>
+<!-- <p align="left">📚 I'm currently learning <br>🎯 Goals:  </p> -->
 
 <h2 align="left">I code with</h2>
 <!-- 
